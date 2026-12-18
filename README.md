@@ -71,7 +71,7 @@ redis-lite/
 Клонируйте репозиторий:
 
 ```bash
-git clone <repository-url>
+git clone 
 cd redis-lite
 ```
 
